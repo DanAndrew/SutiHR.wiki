@@ -20,3 +20,5 @@ Employees of all levels have their own dashboards for quick and easy execution o
 **Save resources and money**
 
 You can deploy any number of modules you need, making the solution highly flexible and affordable. The solution optimizes the resources you need to manage the entire workforce.
+
+Visit: https://www.sutihr.com/ for more details
